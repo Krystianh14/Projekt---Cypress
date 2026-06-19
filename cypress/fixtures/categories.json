@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Makeup",
+    "url": "/index.php?rt=product/category&path=36"
+  },
+  {
+    "name": "Skincare",
+    "url": "/index.php?rt=product/category&path=43"
+  },
+  {
+    "name": "Fragrance",
+    "url": "/index.php?rt=product/category&path=49"
+  },
+  {
+    "name": "Men",
+    "url": "/index.php?rt=product/category&path=58"
+  },
+  {
+    "name": "Hair Care",
+    "url": "/index.php?rt=product/category&path=52"
+  }
+]

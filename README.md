@@ -1,56 +1,78 @@
-# Projekt Cypress - Automation Test Store
+# Automation Test Store - Cypress E2E Tests
 
-Projekt zawiera automatyczne testy end-to-end przygotowane w Cypress oraz TypeScript dla strony:
+This repository contains an end-to-end test automation project created with **Cypress** and **TypeScript**.
 
-https://automationteststore.com
+The tests were prepared for the [Automation Test Store](https://automationteststore.com/) website and cover the most important functionalities of an e-commerce application, such as homepage elements, product categories, product details, search, cart operations and currency change.
 
-Celem projektu jest sprawdzenie podstawowych funkcjonalności sklepu internetowego, takich jak strona główna, kategorie produktów, wyszukiwarka, szczegóły produktu, koszyk oraz zmiana waluty.
+## Project purpose
 
-## Technologie
+The purpose of this project is to practice automated end-to-end testing and demonstrate basic QA automation skills using Cypress.
 
-W projekcie wykorzystano:
+The project focuses on:
+
+- writing clear E2E test scenarios,
+- testing real user flows,
+- organizing selectors and test data,
+- using TypeScript interfaces,
+- separating test data from test logic,
+- improving test readability and maintainability.
+
+## Technologies
+
+The project uses:
 
 - Cypress
 - TypeScript
+- JavaScript
 - Node.js
 - npm
 
-## Zakres testów
+## Tested website
 
-Projekt zawiera testy dla następujących obszarów strony:
+The tests are executed against:
 
-### Home
+```txt
+https://automationteststore.com/
+```
 
-- sprawdzenie poprawnego załadowania strony głównej,
-- sprawdzenie widoczności logo oraz banera,
-- dodanie produktów do koszyka,
-- zmiana waluty i sprawdzenie, czy wartość koszyka ulega zmianie.
+## Test scope
 
-### Category
+The project includes tests for the following areas of the website:
 
-- sprawdzenie, czy wybrane kategorie zawierają produkty,
-- sprawdzenie, czy produkty w kategorii posiadają nazwę, cenę oraz obrazek.
+### Home page
 
-### Products
+- verifies that the homepage loads correctly,
+- checks the visibility of the logo and main banner,
+- adds products to the cart,
+- changes the currency and verifies that cart values are updated.
 
-- wejście w szczegóły produktu,
-- zmiana ilości produktu i dodanie go do koszyka,
-- sprawdzenie opisu produktu,
-- sprawdzenie walidacji dodawania opinii bez poprawnego kodu z obrazka.
+### Product categories
+
+- verifies that selected categories contain products,
+- checks whether products have a name, price and image.
+
+### Product details
+
+- opens a product details page,
+- changes product quantity,
+- adds a product to the cart,
+- verifies product description,
+- checks review form validation when the captcha code is missing or invalid.
 
 ### Search
 
-- wyszukiwanie produktu po nazwie,
-- wyszukiwanie produktu po ogólnej frazie.
+- searches for a product by name,
+- searches for products using a general phrase,
+- verifies that search results are displayed correctly.
 
 ### Cart
 
-- sprawdzenie możliwości zmiany ilości produktu w koszyku,
-- sprawdzenie możliwości usunięcia produktu z koszyka.
+- verifies that product quantity can be changed in the cart,
+- verifies that a product can be removed from the cart.
 
-## Struktura projektu
+## Project structure
 
-```text
+```txt
 cypress/
 ├── e2e/
 │   ├── cart.cy.ts
@@ -81,3 +103,65 @@ cypress/
     ├── e2e.ts
     └── index.d.ts
 ```
+
+## How to run the project
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Krystianh14/Projekt---Cypress.git
+```
+
+### 2. Go to the project folder
+
+```bash
+cd Projekt---Cypress
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Open Cypress Test Runner
+
+```bash
+npx cypress open
+```
+
+### 5. Run tests in headless mode
+
+```bash
+npx cypress run
+```
+
+## Test data
+
+Test data is stored in the `fixtures` folder.
+
+This helps keep the tests cleaner and makes it easier to update product names, categories or search phrases without changing the test logic directly.
+
+## Selectors
+
+Selectors are stored in separate files inside the `selectors` folder.
+
+This improves maintainability because page selectors can be updated in one place when the tested website changes.
+
+## TypeScript interfaces
+
+The project uses TypeScript interfaces for test data models, such as products, categories and search data.
+
+This helps improve code readability and provides better type checking during development.
+
+## What I learned
+
+During this project, I practiced:
+
+- creating E2E tests with Cypress,
+- writing tests for real e-commerce user flows,
+- using fixtures for test data,
+- organizing selectors in separate files,
+- using TypeScript in test automation,
+- structuring a QA automation project,
+- verifying UI elements, cart behavior and form validation.
